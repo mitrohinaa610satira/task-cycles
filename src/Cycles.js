@@ -38,4 +38,4 @@ function symbolsReplace(text) {
 
 // Экспортируем функции для тестов
 module.exports = { rangeSum, iterationCount, symbolsReplace };
-<!-- все готово -->
+// pr
